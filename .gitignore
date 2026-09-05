@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+work_hours.csv
+monthly_targets.json
+
+.streamlit/secrets.toml
